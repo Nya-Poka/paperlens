@@ -52,3 +52,23 @@ class APIContract(unittest.TestCase):
             self.client.get("/api/papers?q=privateText")
         self.assertNotIn("privateText", str(messages.output))
         self.assertIn("/api/papers 200", str(messages.output))
+
+    def test_online_never_substitutes_local_rows(self):
+        # A local record matches this term. Upstream outages must remain distinguishable.
+        with patch("app.federated.search") as search:
+            search.return_value = dict(successes=[], failures=["A"], items=[], total=0)
+            failed = self.client.get("/api/search?q=TCP")
+            self.assertEqual(failed.status_code, 503)
+            self.assertEqual(failed.json()["code"], "UPSTREAM_UNAVAILABLE")
+            self.assertEqual(failed.json()["items"], [])
+            search.return_value = dict(successes=["A"], failures=[], items=[], total=0)
+            empty = self.client.get("/api/search?q=TCP")
+            self.assertEqual(empty.status_code, 200)
+            self.assertEqual(empty.json()["total"], 0)
+            self.assertEqual(self.client.get("/api/papers?q=TCP").json()["total"], 3)
+
+    def test_invalid_online_query_does_not_call_sources(self):
+        with patch("federated._fetch") as fetch:
+            for query in ("", "q=x&from=2020&to=2019", "q=x&field=invalid", "q="+"q"*101):
+                self.assertEqual(self.client.get("/api/search?"+query).status_code, 400)
+            fetch.assert_not_called()

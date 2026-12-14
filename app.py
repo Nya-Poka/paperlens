@@ -12,6 +12,7 @@ from fastapi.staticfiles import StaticFiles
 from starlette.exceptions import HTTPException
 
 import engine
+import federated
 
 STATIC = Path(__file__).resolve().parent / "static"
 log = logging.getLogger("uvicorn.error")
@@ -78,6 +79,16 @@ def create_app(path=engine.DB_PATH):
     @api.get("/api/papers")
     def search(request: Request):
         return engine.search(path, params(request))
+
+    @api.get("/api/search")
+    def online_search(request: Request):
+        result = federated.search(params(request))
+        if not result["successes"]:
+            return JSONResponse({
+                **result, "code": "UPSTREAM_UNAVAILABLE",
+                "message": "学术来源暂时无法连接，请稍后重试。",
+            }, status_code=503)
+        return result
 
     @api.get("/api/papers/{paper_id}")
     def paper(paper_id: str):
