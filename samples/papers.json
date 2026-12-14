@@ -1,0 +1,1229 @@
+[
+  {
+    "source": "Crossref",
+    "sourceId": "10.1145/52324.52356",
+    "title": "Congestion avoidance and control",
+    "authors": [
+      "V. Jacobson"
+    ],
+    "year": 1988,
+    "venue": "Symposium proceedings on Communications architectures and protocols",
+    "doi": "10.1145/52324.52356",
+    "url": "https://doi.org/10.1145/52324.52356",
+    "abstract": "TCP 如何适应不断变化的链路容量？文章讨论慢启动、拥塞避免和重传计时，解释发送端怎样用确认反馈调节在途数据量。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1093/ietcom/e89-b.6.1766",
+    "title": "TCP-STAR: TCP Congestion Control Method for Satellite Internet",
+    "authors": [
+      "H. OBATA"
+    ],
+    "year": 2006,
+    "venue": "IEICE Transactions on Communications",
+    "doi": "10.1093/ietcom/e89-b.6.1766",
+    "url": "https://doi.org/10.1093/ietcom/e89-b.6.1766",
+    "abstract": "卫星网络往返时间长，发送端收到反馈较慢。论文介绍适用于卫星互联网的 TCP-STAR 拥塞控制方法。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1587/elex.10.20130349",
+    "title": "TCP congestion control for wireless datacenters",
+    "authors": [
+      "Jingyuan Wang",
+      "Yunjing Jiang",
+      "Yuanxin Ouyang",
+      "Chao Li",
+      "Zhang Xiong",
+      "Junxia Cai"
+    ],
+    "year": 2013,
+    "venue": "IEICE Electronics Express",
+    "doi": "10.1587/elex.10.20130349",
+    "url": "https://doi.org/10.1587/elex.10.20130349",
+    "abstract": "无线数据中心的传输介质与有线网络不同，论文讨论在这种环境中设计 TCP 拥塞控制的思路。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1016/s1389-1286(02)00291-8",
+    "title": "TCP-Real: receiver-oriented congestion control",
+    "authors": [
+      "V. Tsaoussidis",
+      "C. Zhang"
+    ],
+    "year": 2002,
+    "venue": "Computer Networks",
+    "doi": "10.1016/s1389-1286(02)00291-8",
+    "url": "https://doi.org/10.1016/s1389-1286(02)00291-8",
+    "abstract": "TCP-Real 从接收端的视角设计拥塞控制。可以将接收端观察到的数据到达情况与发送端获得的确认反馈进行对比。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1016/j.comnet.2007.01.004",
+    "title": "Extending TCP congestion control to multicast",
+    "authors": [
+      "Hualiang Chen",
+      "Zhongxin Liu",
+      "Zengqiang Chen",
+      "Zhuzhi Yuan"
+    ],
+    "year": 2007,
+    "venue": "Computer Networks",
+    "doi": "10.1016/j.comnet.2007.01.004",
+    "url": "https://doi.org/10.1016/j.comnet.2007.01.004",
+    "abstract": "同一个发送端面对多条具有不同带宽和时延的路径时，应如何确定发送速率？论文探讨将 TCP 拥塞控制扩展至组播的方法。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.3311/pp.ee.2007-1-2.06",
+    "title": "Throughput analysis of Scalable TCP congestion control",
+    "authors": [
+      "Mohamed Tekala",
+      "Róbert Szabó"
+    ],
+    "year": 2007,
+    "venue": "Periodica Polytechnica Electrical Engineering",
+    "doi": "10.3311/pp.ee.2007-1-2.06",
+    "url": "https://doi.org/10.3311/pp.ee.2007-1-2.06",
+    "abstract": "通过分析 Scalable TCP 的吞吐量，研究拥塞窗口调整规则与链路利用率之间的关系。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1145/3366693",
+    "title": "The Great Internet TCP Congestion Control Census",
+    "authors": [
+      "Ayush Mishra",
+      "Xiangpeng Sun",
+      "Atishya Jain",
+      "Sameer Pande",
+      "Raj Joshi",
+      "Ben Leong"
+    ],
+    "year": 2019,
+    "venue": "Proceedings of the ACM on Measurement and Analysis of Computing Systems",
+    "doi": "10.1145/3366693",
+    "url": "https://doi.org/10.1145/3366693",
+    "abstract": "互联网中究竟采用了哪些 TCP 拥塞控制算法？这项大规模测量研究从部署角度观察不同算法的使用情况。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1016/s0166-5316(03)00098-1",
+    "title": "Performance evaluation of Westwood+ TCP congestion control",
+    "authors": [
+      "S. Mascolo",
+      "L.A. Grieco",
+      "R. Ferorelli",
+      "P. Camarda",
+      "G. Piscitelli"
+    ],
+    "year": 2004,
+    "venue": "Performance Evaluation",
+    "doi": "10.1016/s0166-5316(03)00098-1",
+    "url": "https://doi.org/10.1016/s0166-5316(03)00098-1",
+    "abstract": "论文从性能评估的角度研究 Westwood+ TCP 拥塞控制。阅读时可关注带宽估算和丢包后的窗口调整。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1109/access.2023.3268008",
+    "title": "Adaptive Partially Reliable Delivery of Immersive Media Over QUIC-HTTP/3",
+    "authors": [
+      "Hemanth Kumar Ravuri",
+      "Maria Torres Vega",
+      "Jeroen Der Van Hooft",
+      "Tim Wauters",
+      "Filip De Turck"
+    ],
+    "year": 2023,
+    "venue": "IEEE Access",
+    "doi": "10.1109/access.2023.3268008",
+    "url": "https://doi.org/10.1109/access.2023.3268008",
+    "abstract": "沉浸式媒体对传输时限敏感。论文讨论如何借助 QUIC 与 HTTP/3 的部分可靠传输，在内容完整性和时效性之间作取舍。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1145/3730985",
+    "title": "QUIC Steps: Evaluating Pacing Strategies in QUIC Implementations",
+    "authors": [
+      "Marcel Kempf",
+      "Simon Tietz",
+      "Benedikt Jaeger",
+      "Johannes Späth",
+      "Georg Carle",
+      "Johannes Zirngibl"
+    ],
+    "year": 2025,
+    "venue": "Proceedings of the ACM on Networking",
+    "doi": "10.1145/3730985",
+    "url": "https://doi.org/10.1145/3730985",
+    "abstract": "不同 QUIC 实现怎样控制分组的发送节奏？文章比较发送间隔策略，为研究突发流量与排队提供切入点。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1145/3768988",
+    "title": "Waiting for QUIC: Passive Measurements to Understand QUIC Deployments",
+    "authors": [
+      "Jonas Mücke",
+      "Marcin Nawrocki",
+      "Raphael Hiesgen",
+      "Patrick Sattler",
+      "Johannes Zirngibl",
+      "Georg Carle",
+      "Jan Luxemburk",
+      "Thomas C. Schmidt",
+      "Matthias Wählisch"
+    ],
+    "year": 2025,
+    "venue": "Proceedings of the ACM on Networking",
+    "doi": "10.1145/3768988",
+    "url": "https://doi.org/10.1145/3768988",
+    "abstract": "这项研究利用被动网络测量，观察 QUIC 在真实网络中的部署情况，适合与传输协议规范对照阅读。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1109/tnsm.2024.3383787",
+    "title": "On Cross-Layer Interactions of QUIC, Encrypted DNS and HTTP/3: Design, Evaluation, and Dataset",
+    "authors": [
+      "Jayasree Sengupta",
+      "Mike Kosek",
+      "Justus Fries",
+      "Simone Ferlin-Reiter",
+      "Vaibhav Bajpai"
+    ],
+    "year": 2024,
+    "venue": "IEEE Transactions on Network and Service Management",
+    "doi": "10.1109/tnsm.2024.3383787",
+    "url": "https://doi.org/10.1109/tnsm.2024.3383787",
+    "abstract": "文章将加密 DNS、QUIC 和 HTTP/3 放在同一条访问路径中，探讨各层交互对测量与性能评估的影响。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1007/s11432-025-4574-3",
+    "title": "QUIC-Space: adaptive FEC-enhanced QUIC for reliable deep space communication",
+    "authors": [
+      "Jianhao Yu",
+      "Ye Li",
+      "Wenfeng Li",
+      "Kanglian Zhao"
+    ],
+    "year": 2025,
+    "venue": "Science China Information Sciences",
+    "doi": "10.1007/s11432-025-4574-3",
+    "url": "https://doi.org/10.1007/s11432-025-4574-3",
+    "abstract": "深空通信的长时延使重传十分昂贵。论文介绍在 QUIC 中引入自适应前向纠错的可靠传输方案。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1007/s42979-021-00468-0",
+    "title": "Analysis of QUIC Transported CoAP",
+    "authors": [
+      "Rolando Herrero"
+    ],
+    "year": 2021,
+    "venue": "SN Computer Science",
+    "doi": "10.1007/s42979-021-00468-0",
+    "url": "https://doi.org/10.1007/s42979-021-00468-0",
+    "abstract": "面向受限设备的 CoAP 能否使用 QUIC 作为传输协议？文章分析这种协议组合的特点。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.2478/popets-2019-0028",
+    "title": "Oblivious DNS: Practical Privacy for DNS Queries",
+    "authors": [
+      "Paul Schmitt",
+      "Anne Edmundson",
+      "Allison Mankin",
+      "Nick Feamster"
+    ],
+    "year": 2019,
+    "venue": "Proceedings on Privacy Enhancing Technologies",
+    "doi": "10.2478/popets-2019-0028",
+    "url": "https://doi.org/10.2478/popets-2019-0028",
+    "abstract": "通过分离客户端身份与查询内容，Oblivious DNS 探讨如何降低域名解析对用户隐私的影响。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1002/nem.1864",
+    "title": "DNS‐Class: immediate classification of IP flows using DNS",
+    "authors": [
+      "Paweł Foremski",
+      "Christian Callegari",
+      "Michele Pagano"
+    ],
+    "year": 2014,
+    "venue": "International Journal of Network Management",
+    "doi": "10.1002/nem.1864",
+    "url": "https://doi.org/10.1002/nem.1864",
+    "abstract": "论文研究利用 DNS 信息对 IP 流量进行快速分类的方法，连接域名解析过程与后续的数据传输。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1109/access.2022.3215753",
+    "title": "A Comprehensive Study of DNS Operational Issues by Mining DNS Forums",
+    "authors": [
+      "Xianran Liao",
+      "Jiacen Xu",
+      "Qifan Zhang",
+      "Zhou Li"
+    ],
+    "year": 2022,
+    "venue": "IEEE Access",
+    "doi": "10.1109/access.2022.3215753",
+    "url": "https://doi.org/10.1109/access.2022.3215753",
+    "abstract": "从 DNS 运维论坛中的实际问题出发，归纳域名系统运行中遇到的困难和常见故障。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.3390/computers9030064",
+    "title": "Privacy-Preserving Passive DNS",
+    "authors": [
+      "Pavlos Papadopoulos",
+      "Nikolaos Pitropakis",
+      "William J. Buchanan",
+      "Owen Lo",
+      "Sokratis Katsikas"
+    ],
+    "year": 2020,
+    "venue": "Computers",
+    "doi": "10.3390/computers9030064",
+    "url": "https://doi.org/10.3390/computers9030064",
+    "abstract": "被动 DNS 数据有助于理解域名解析行为，也可能暴露用户信息。论文研究如何在采集和分析中保护隐私。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1145/1096536.1096548",
+    "title": "BGP routing changes",
+    "authors": [
+      "Renata Teixeira",
+      "Sharad Agarwal",
+      "Jennifer Rexford"
+    ],
+    "year": 2005,
+    "venue": "ACM SIGCOMM Computer Communication Review",
+    "doi": "10.1145/1096536.1096548",
+    "url": "https://doi.org/10.1145/1096536.1096548",
+    "abstract": "从互联网中的 BGP 路由变化出发，研究域间路径随时间改变的现象。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1145/1232919.1232921",
+    "title": "BGP routing dynamics revisited",
+    "authors": [
+      "Jun Li",
+      "Michael Guidero",
+      "Zhen Wu",
+      "Eric Purpus",
+      "Toby Ehrenkranz"
+    ],
+    "year": 2007,
+    "venue": "ACM SIGCOMM Computer Communication Review",
+    "doi": "10.1145/1232919.1232921",
+    "url": "https://doi.org/10.1145/1232919.1232921",
+    "abstract": "文章重新考察 BGP 路由动态。可关注观测点和时间范围如何影响对路由稳定性的判断。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1109/tnsm.2022.3177471",
+    "title": "BGP-Multipath Routing in the Internet",
+    "authors": [
+      "Jie Li",
+      "Vasileios Giotsas",
+      "Yangyang Wang",
+      "Shi Zhou"
+    ],
+    "year": 2022,
+    "venue": "IEEE Transactions on Network and Service Management",
+    "doi": "10.1109/tnsm.2022.3177471",
+    "url": "https://doi.org/10.1109/tnsm.2022.3177471",
+    "abstract": "分析互联网中的 BGP 多路径路由，探讨自治系统之间可同时使用多条路径的场景。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1016/j.comnet.2004.02.003",
+    "title": "On characterizing BGP routing table growth",
+    "authors": [
+      "Tian Bu",
+      "Lixin Gao",
+      "Don Towsley"
+    ],
+    "year": 2004,
+    "venue": "Computer Networks",
+    "doi": "10.1016/j.comnet.2004.02.003",
+    "url": "https://doi.org/10.1016/j.comnet.2004.02.003",
+    "abstract": "BGP 路由表为何持续增长？这项研究分析表项规模变化，适合联系前缀聚合与可扩展性阅读。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1145/1052812.1052827",
+    "title": "IPv4 address allocation and the BGP routing table evolution",
+    "authors": [
+      "Xiaoqiao Meng",
+      "Zhiguo Xu",
+      "Beichuan Zhang",
+      "Geoff Huston",
+      "Songwu Lu",
+      "Lixia Zhang"
+    ],
+    "year": 2005,
+    "venue": "ACM SIGCOMM Computer Communication Review",
+    "doi": "10.1145/1052812.1052827",
+    "url": "https://doi.org/10.1145/1052812.1052827",
+    "abstract": "将 IPv4 地址分配与 BGP 路由表的演化联系起来，研究地址空间管理和路由规模之间的关系。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1016/j.comnet.2015.02.014",
+    "title": "Software-Defined Networking: A survey",
+    "authors": [
+      "Hamid Farhady",
+      "HyunYong Lee",
+      "Akihiro Nakao"
+    ],
+    "year": 2015,
+    "venue": "Computer Networks",
+    "doi": "10.1016/j.comnet.2015.02.014",
+    "url": "https://doi.org/10.1016/j.comnet.2015.02.014",
+    "abstract": "从网络控制与数据转发的分工出发，综述软件定义网络（SDN）的架构与研究方向。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1109/comst.2015.2402617",
+    "title": "Programmable Networks—From Software-Defined Radio to Software-Defined Networking",
+    "authors": [
+      "Daniel F. Macedo",
+      "Dorgival Guedes",
+      "Luiz F. M. Vieira",
+      "Marcos A. M. Vieira",
+      "Michele Nogueira"
+    ],
+    "year": 2015,
+    "venue": "IEEE Communications Surveys & Tutorials",
+    "doi": "10.1109/comst.2015.2402617",
+    "url": "https://doi.org/10.1109/comst.2015.2402617",
+    "abstract": "文章从软件定义无线电延伸到软件定义网络（SDN），梳理不同层次的网络可编程能力。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1109/90.251892",
+    "title": "Random early detection gateways for congestion avoidance",
+    "authors": [
+      "S. Floyd",
+      "V. Jacobson"
+    ],
+    "year": 1993,
+    "venue": "IEEE/ACM Transactions on Networking",
+    "doi": "10.1109/90.251892",
+    "url": "https://doi.org/10.1109/90.251892",
+    "abstract": "RED 在队列填满前就根据平均队列长度提前给出拥塞信号。文章从网关角度讨论拥塞避免，可与 TCP 端系统的拥塞控制对照。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1109/90.282603",
+    "title": "On the self-similar nature of Ethernet traffic (extended version)",
+    "authors": [
+      "W.E. Leland",
+      "M.S. Taqqu",
+      "W. Willinger",
+      "D.V. Wilson"
+    ],
+    "year": 1994,
+    "venue": "IEEE/ACM Transactions on Networking",
+    "doi": "10.1109/90.282603",
+    "url": "https://doi.org/10.1109/90.282603",
+    "abstract": "通过以太网流量的自相似现象，讨论为什么在放大或缩小观察时间尺度后仍然能看到突发流量。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1109/90.392383",
+    "title": "Wide area traffic: the failure of Poisson modeling",
+    "authors": [
+      "V. Paxson",
+      "S. Floyd"
+    ],
+    "year": 1995,
+    "venue": "IEEE/ACM Transactions on Networking",
+    "doi": "10.1109/90.392383",
+    "url": "https://doi.org/10.1109/90.392383",
+    "abstract": "广域网中的事件到达能否简单视作相互独立？文章讨论用泊松模型描述网络流量的局限。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1109/tnet.2015.2487344",
+    "title": "Efficient Multi-User Computation Offloading for Mobile-Edge Cloud Computing",
+    "authors": [
+      "Xu Chen",
+      "Lei Jiao",
+      "Wenzhong Li",
+      "Xiaoming Fu"
+    ],
+    "year": 2016,
+    "venue": "IEEE/ACM Transactions on Networking",
+    "doi": "10.1109/tnet.2015.2487344",
+    "url": "https://doi.org/10.1109/tnet.2015.2487344",
+    "abstract": "多名移动用户同时向边缘云卸载计算任务时，计算资源和无线链路需要共同分配。文章讨论这种场景中的效率问题。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1109/tnet.2002.808407",
+    "title": "Chord: a scalable peer-to-peer lookup protocol for internet applications",
+    "authors": [
+      "I. Stoica",
+      "R. Morris",
+      "D. Liben-Nowell",
+      "D.R. Karger",
+      "M.F. Kaashoek",
+      "F. Dabek",
+      "H. Balakrishnan"
+    ],
+    "year": 2003,
+    "venue": "IEEE/ACM Transactions on Networking",
+    "doi": "10.1109/tnet.2002.808407",
+    "url": "https://doi.org/10.1109/tnet.2002.808407",
+    "abstract": "Chord 在分布式对等网络中按键定位节点。环形标识空间与跳跃查询路径是理解其可扩展性的关键。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1109/tnet.2004.828953",
+    "title": "Medium Access Control With Coordinated Adaptive Sleeping for Wireless Sensor Networks",
+    "authors": [
+      "W. Ye",
+      "J. Heidemann",
+      "D. Estrin"
+    ],
+    "year": 2004,
+    "venue": "IEEE/ACM Transactions on Networking",
+    "doi": "10.1109/tnet.2004.828953",
+    "url": "https://doi.org/10.1109/tnet.2004.828953",
+    "abstract": "无线传感器节点如何在节省电能的同时保持通信？论文从介质访问控制角度研究协调休眠机制。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1109/tnet.2003.818197",
+    "title": "An algebraic approach to network coding",
+    "authors": [
+      "R. Koetter",
+      "M. Medard"
+    ],
+    "year": 2003,
+    "venue": "IEEE/ACM Transactions on Networking",
+    "doi": "10.1109/tnet.2003.818197",
+    "url": "https://doi.org/10.1109/tnet.2003.818197",
+    "abstract": "以代数方法刻画网络编码，讨论中间节点组合信息与传统逐包转发的区别。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1109/90.879343",
+    "title": "Fair end-to-end window-based congestion control",
+    "authors": [
+      "J. Mo",
+      "J. Walrand"
+    ],
+    "year": 2000,
+    "venue": "IEEE/ACM Transactions on Networking",
+    "doi": "10.1109/90.879343",
+    "url": "https://doi.org/10.1109/90.879343",
+    "abstract": "多个连接竞争瓶颈链路时，端到端的窗口调节如何影响带宽公平性？论文从拥塞控制算法角度分析这一问题。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1109/tnet.2008.923722",
+    "title": "XORs in the Air: Practical Wireless Network Coding",
+    "authors": [
+      "S. Katti",
+      "H. Rahul",
+      "Wenjun Hu",
+      "D. Katabi",
+      "M. Medard",
+      "J. Crowcroft"
+    ],
+    "year": 2008,
+    "venue": "IEEE/ACM Transactions on Networking",
+    "doi": "10.1109/tnet.2008.923722",
+    "url": "https://doi.org/10.1109/tnet.2008.923722",
+    "abstract": "无线广播能让多个节点同时听到一个分组。本文讨论如何利用异或编码减少重复的无线传输。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1109/90.502236",
+    "title": "Efficient fair queuing using deficit round-robin",
+    "authors": [
+      "M. Shreedhar",
+      "G. Varghese"
+    ],
+    "year": 1996,
+    "venue": "IEEE/ACM Transactions on Networking",
+    "doi": "10.1109/90.502236",
+    "url": "https://doi.org/10.1109/90.502236",
+    "abstract": "差额轮询为每个队列保留未用完的服务额度。文章讨论如何在不同长度的数据包之间实现高效公平调度。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1109/90.842137",
+    "title": "Modeling TCP Reno performance: a simple model and its empirical validation",
+    "authors": [
+      "J. Padhye",
+      "V. Firoiu",
+      "D.F. Towsley",
+      "J.F. Kurose"
+    ],
+    "year": 2000,
+    "venue": "IEEE/ACM Transactions on Networking",
+    "doi": "10.1109/90.842137",
+    "url": "https://doi.org/10.1109/90.842137",
+    "abstract": "建立 TCP Reno 性能模型并通过测量验证。阅读时可重点关注往返时延、丢包和吞吐量之间的关系。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1109/90.650137",
+    "title": "A comparison of mechanisms for improving TCP performance over wireless links",
+    "authors": [
+      "H. Balakrishnan",
+      "V.N. Padmanabhan",
+      "S. Seshan",
+      "R.H. Katz"
+    ],
+    "year": 1997,
+    "venue": "IEEE/ACM Transactions on Networking",
+    "doi": "10.1109/90.650137",
+    "url": "https://doi.org/10.1109/90.650137",
+    "abstract": "无线链路错误也会造成丢包。论文比较多种提升无线网络 TCP 性能的机制，帮助理解链路层恢复与端到端重传的取舍。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1109/tnet.2003.822655",
+    "title": "Measuring ISP Topologies With Rocketfuel",
+    "authors": [
+      "N. Spring",
+      "R. Mahajan",
+      "D. Wetherall",
+      "T. Anderson"
+    ],
+    "year": 2004,
+    "venue": "IEEE/ACM Transactions on Networking",
+    "doi": "10.1109/tnet.2003.822655",
+    "url": "https://doi.org/10.1109/tnet.2003.822655",
+    "abstract": "通过 Rocketfuel 研究互联网服务提供商的网络拓扑，关注怎样从分散的路径观测还原网络结构。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1109/90.611099",
+    "title": "The performance of TCP/IP for networks with high bandwidth-delay products and random loss",
+    "authors": [
+      "T.V. Lakshman",
+      "U. Madhow"
+    ],
+    "year": 1997,
+    "venue": "IEEE/ACM Transactions on Networking",
+    "doi": "10.1109/90.611099",
+    "url": "https://doi.org/10.1109/90.611099",
+    "abstract": "研究高带宽时延积网络中随机丢包对 TCP/IP 性能的影响，适合配合窗口大小和重传机制阅读。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1109/90.974527",
+    "title": "On inferring autonomous system relationships in the Internet",
+    "authors": [
+      "Lixin Gao"
+    ],
+    "year": 2001,
+    "venue": "IEEE/ACM Transactions on Networking",
+    "doi": "10.1109/90.974527",
+    "url": "https://doi.org/10.1109/90.974527",
+    "abstract": "论文研究如何从互联网路径信息推断自治系统之间的关系，帮助理解商业关系对域间路由决策的影响。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1109/90.779192",
+    "title": "End-to-end Internet packet dynamics",
+    "authors": [
+      "V. Paxson"
+    ],
+    "year": 1999,
+    "venue": "IEEE/ACM Transactions on Networking",
+    "doi": "10.1109/90.779192",
+    "url": "https://doi.org/10.1109/90.779192",
+    "abstract": "从端到端测量角度研究互联网分组的传输过程，适合联系时延、丢包与路径变化阅读。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1109/tnet.2006.886335",
+    "title": "FAST TCP: Motivation, Architecture, Algorithms, Performance",
+    "authors": [
+      "David X. Wei",
+      "Cheng Jin",
+      "Steven H. Low",
+      "Sanjay Hegde"
+    ],
+    "year": 2006,
+    "venue": "IEEE/ACM Transactions on Networking",
+    "doi": "10.1109/tnet.2006.886335",
+    "url": "https://doi.org/10.1109/tnet.2006.886335",
+    "abstract": "FAST TCP 以时延信息辅助拥塞控制。论文从设计动机、系统结构和算法出发讨论传输性能。"
+  },
+  {
+    "source": "Crossref",
+    "sourceId": "10.1109/tnet.2003.815304",
+    "title": "End-to-end available bandwidth: Measurement methodology, dynamics, and relation with TCP throughput",
+    "authors": [
+      "M. Jain",
+      "C. Dovrolis"
+    ],
+    "year": 2003,
+    "venue": "IEEE/ACM Transactions on Networking",
+    "doi": "10.1109/tnet.2003.815304",
+    "url": "https://doi.org/10.1109/tnet.2003.815304",
+    "abstract": "文章研究端到端可用带宽的测量与变化，并讨论可用带宽与实际 TCP 吞吐量之间的关系。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC9293",
+    "title": "Transmission Control Protocol (TCP)",
+    "authors": [
+      "W. Eddy"
+    ],
+    "year": 2022,
+    "venue": "RFC 9293",
+    "doi": "10.17487/rfc9293",
+    "url": "https://www.rfc-editor.org/rfc/rfc9293.html",
+    "abstract": "从连接建立到关闭，系统梳理 TCP 如何用序号、确认和重传提供面向应用的可靠字节流。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC5681",
+    "title": "TCP Congestion Control",
+    "authors": [
+      "M. Allman",
+      "V. Paxson",
+      "E. Blanton"
+    ],
+    "year": 2009,
+    "venue": "RFC 5681",
+    "doi": "10.17487/rfc5681",
+    "url": "https://www.rfc-editor.org/rfc/rfc5681.html",
+    "abstract": "TCP 发送端如何控制在途数据？这份规范串联慢启动、拥塞避免、快速重传和快速恢复四种算法。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC6298",
+    "title": "Computing TCP's Retransmission Timer",
+    "authors": [
+      "V. Paxson",
+      "M. Allman",
+      "J. Chu",
+      "M. Sargent"
+    ],
+    "year": 2011,
+    "venue": "RFC 6298",
+    "doi": "10.17487/rfc6298",
+    "url": "https://www.rfc-editor.org/rfc/rfc6298.html",
+    "abstract": "TCP 如何区分丢包和较长的网络时延？文档给出利用往返时间及其波动计算重传超时的规则。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC7323",
+    "title": "TCP Extensions for High Performance",
+    "authors": [
+      "D. Borman",
+      "B. Braden",
+      "V. Jacobson",
+      "R. Scheffenegger"
+    ],
+    "year": 2014,
+    "venue": "RFC 7323",
+    "doi": "10.17487/rfc7323",
+    "url": "https://www.rfc-editor.org/rfc/rfc7323.html",
+    "abstract": "带宽大、往返时间长的链路需要更大的接收窗口。规范介绍 TCP 窗口扩大和时间戳选项。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC2018",
+    "title": "TCP Selective Acknowledgment Options",
+    "authors": [
+      "M. Mathis",
+      "J. Mahdavi",
+      "S. Floyd",
+      "A. Romanow"
+    ],
+    "year": 1996,
+    "venue": "RFC 2018",
+    "doi": "10.17487/rfc2018",
+    "url": "https://www.rfc-editor.org/rfc/rfc2018.html",
+    "abstract": "TCP 选择确认允许接收端列出已收到的不连续数据块，帮助发送端定位缺口，减少不必要的重传。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC6675",
+    "title": "A Conservative Loss Recovery Algorithm Based on Selective Acknowledgment (SACK) for TCP",
+    "authors": [
+      "E. Blanton",
+      "M. Allman",
+      "L. Wang",
+      "I. Jarvinen",
+      "M. Kojo",
+      "Y. Nishida"
+    ],
+    "year": 2012,
+    "venue": "RFC 6675",
+    "doi": "10.17487/rfc6675",
+    "url": "https://www.rfc-editor.org/rfc/rfc6675.html",
+    "abstract": "结合 TCP 的选择确认信息，发送端可以在一次恢复过程中估计还有多少数据在途，并选择需要重传的报文段。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC6582",
+    "title": "The NewReno Modification to TCP's Fast Recovery Algorithm",
+    "authors": [
+      "T. Henderson",
+      "S. Floyd",
+      "A. Gurtov",
+      "Y. Nishida"
+    ],
+    "year": 2012,
+    "venue": "RFC 6582",
+    "doi": "10.17487/rfc6582",
+    "url": "https://www.rfc-editor.org/rfc/rfc6582.html",
+    "abstract": "TCP NewReno 通过处理部分确认，在一个窗口丢失多个报文段时维持快速恢复状态。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC9438",
+    "title": "CUBIC for Fast and Long-Distance Networks",
+    "authors": [
+      "L. Xu",
+      "S. Ha",
+      "I. Rhee",
+      "V. Goel",
+      "L. Eggert"
+    ],
+    "year": 2023,
+    "venue": "RFC 9438",
+    "doi": "10.17487/rfc9438",
+    "url": "https://www.rfc-editor.org/rfc/rfc9438.html",
+    "abstract": "以距离上次拥塞事件的时间为自变量，CUBIC 用三次函数调整拥塞窗口，适用于高带宽、长时延路径上的 TCP 拥塞控制。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC3168",
+    "title": "The Addition of Explicit Congestion Notification (ECN) to IP",
+    "authors": [
+      "K. Ramakrishnan",
+      "S. Floyd",
+      "D. Black"
+    ],
+    "year": 2001,
+    "venue": "RFC 3168",
+    "doi": "10.17487/rfc3168",
+    "url": "https://www.rfc-editor.org/rfc/rfc3168.html",
+    "abstract": "路由器可用显式拥塞通知标记 IP 分组。接收端通过 TCP 确认把信号传回发送端，使其在丢包前放缓发送。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC7413",
+    "title": "TCP Fast Open",
+    "authors": [
+      "Y. Cheng",
+      "J. Chu",
+      "S. Radhakrishnan",
+      "A. Jain"
+    ],
+    "year": 2014,
+    "venue": "RFC 7413",
+    "doi": "10.17487/rfc7413",
+    "url": "https://www.rfc-editor.org/rfc/rfc7413.html",
+    "abstract": "TCP Fast Open 让客户端在满足条件时随连接请求发送数据，降低重复建立连接所需的等待时间。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC6928",
+    "title": "Increasing TCP's Initial Window",
+    "authors": [
+      "J. Chu",
+      "N. Dukkipati",
+      "Y. Cheng",
+      "M. Mathis"
+    ],
+    "year": 2013,
+    "venue": "RFC 6928",
+    "doi": "10.17487/rfc6928",
+    "url": "https://www.rfc-editor.org/rfc/rfc6928.html",
+    "abstract": "增大 TCP 初始拥塞窗口有何收益和代价？这份实验性文档讨论短流的完成时间和突发发送造成的排队风险。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC8684",
+    "title": "TCP Extensions for Multipath Operation with Multiple Addresses",
+    "authors": [
+      "A. Ford",
+      "C. Raiciu",
+      "M. Handley",
+      "O. Bonaventure",
+      "C. Paasch"
+    ],
+    "year": 2020,
+    "venue": "RFC 8684",
+    "doi": "10.17487/rfc8684",
+    "url": "https://www.rfc-editor.org/rfc/rfc8684.html",
+    "abstract": "多路径 TCP 将同一连接分配到不同地址之间的多条子流上，允许应用同时利用多条网络路径。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC8985",
+    "title": "The RACK-TLP Loss Detection Algorithm for TCP",
+    "authors": [
+      "Y. Cheng",
+      "N. Cardwell",
+      "N. Dukkipati",
+      "P. Jha"
+    ],
+    "year": 2021,
+    "venue": "RFC 8985",
+    "doi": "10.17487/rfc8985",
+    "url": "https://www.rfc-editor.org/rfc/rfc8985.html",
+    "abstract": "TCP 可利用已送达报文段的发送时间推断丢包。RACK 与尾部丢失探测相结合，改善短流末尾的数据恢复。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC9000",
+    "title": "QUIC: A UDP-Based Multiplexed and Secure Transport",
+    "authors": [
+      "J. Iyengar",
+      "M. Thomson"
+    ],
+    "year": 2021,
+    "venue": "RFC 9000",
+    "doi": "10.17487/rfc9000",
+    "url": "https://www.rfc-editor.org/rfc/rfc9000.html",
+    "abstract": "QUIC 在 UDP 之上提供多路传输、连接迁移和流量控制。读者可以借此理解独立数据流为何能减少相互等待。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC9001",
+    "title": "Using TLS to Secure QUIC",
+    "authors": [
+      "M. Thomson",
+      "S. Turner"
+    ],
+    "year": 2021,
+    "venue": "RFC 9001",
+    "doi": "10.17487/rfc9001",
+    "url": "https://www.rfc-editor.org/rfc/rfc9001.html",
+    "abstract": "梳理 TLS 握手与 QUIC 传输之间的分工，介绍不同加密级别的数据如何随连接建立过程传递。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC9002",
+    "title": "QUIC Loss Detection and Congestion Control",
+    "authors": [
+      "J. Iyengar",
+      "I. Swett"
+    ],
+    "year": 2021,
+    "venue": "RFC 9002",
+    "doi": "10.17487/rfc9002",
+    "url": "https://www.rfc-editor.org/rfc/rfc9002.html",
+    "abstract": "QUIC 如何确认已收到的分组并检测丢失？文档给出往返时间估计、探测超时和拥塞控制的处理流程。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC9110",
+    "title": "HTTP Semantics",
+    "authors": [
+      "R. Fielding",
+      "M. Nottingham",
+      "J. Reschke"
+    ],
+    "year": 2022,
+    "venue": "RFC 9110",
+    "doi": "10.17487/rfc9110",
+    "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+    "abstract": "介绍 HTTP 请求方法、状态码、资源表示和条件请求。可结合浏览器网络面板理解一次检索请求的语义。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC9111",
+    "title": "HTTP Caching",
+    "authors": [
+      "R. Fielding",
+      "M. Nottingham",
+      "J. Reschke"
+    ],
+    "year": 2022,
+    "venue": "RFC 9111",
+    "doi": "10.17487/rfc9111",
+    "url": "https://www.rfc-editor.org/rfc/rfc9111.html",
+    "abstract": "HTTP 缓存如何确定响应能否复用？从新鲜度、验证和缓存控制字段理解重复访问时的网络开销。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC9112",
+    "title": "HTTP/1.1",
+    "authors": [
+      "R. Fielding",
+      "M. Nottingham",
+      "J. Reschke"
+    ],
+    "year": 2022,
+    "venue": "RFC 9112",
+    "doi": "10.17487/rfc9112",
+    "url": "https://www.rfc-editor.org/rfc/rfc9112.html",
+    "abstract": "HTTP/1.1 在字节流中如何区分相邻的消息？文档说明起始行、首部、消息长度及持久连接规则。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC9113",
+    "title": "HTTP/2",
+    "authors": [
+      "M. Thomson",
+      "C. Benfield"
+    ],
+    "year": 2022,
+    "venue": "RFC 9113",
+    "doi": "10.17487/rfc9113",
+    "url": "https://www.rfc-editor.org/rfc/rfc9113.html",
+    "abstract": "HTTP/2 用帧组织消息，并允许请求与响应在一条连接上交错传输。文档进一步说明流量控制的作用。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC9114",
+    "title": "HTTP/3",
+    "authors": [
+      "M. Bishop"
+    ],
+    "year": 2022,
+    "venue": "RFC 9114",
+    "doi": "10.17487/rfc9114",
+    "url": "https://www.rfc-editor.org/rfc/rfc9114.html",
+    "abstract": "HTTP/3 将请求和响应映射到 QUIC 流。可与 HTTP/2 对照阅读，分析传输层丢包对不同请求的影响。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC9204",
+    "title": "QPACK: Field Compression for HTTP/3",
+    "authors": [
+      "C. Krasic",
+      "M. Bishop",
+      "A. Frindell"
+    ],
+    "year": 2022,
+    "venue": "RFC 9204",
+    "doi": "10.17487/rfc9204",
+    "url": "https://www.rfc-editor.org/rfc/rfc9204.html",
+    "abstract": "QPACK 为 HTTP/3 压缩首部字段。静态表与动态表的组合体现压缩效率和流阻塞之间的取舍。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC1034",
+    "title": "Domain names - concepts and facilities",
+    "authors": [
+      "P. Mockapetris"
+    ],
+    "year": 1987,
+    "venue": "RFC 1034",
+    "doi": "10.17487/rfc1034",
+    "url": "https://www.rfc-editor.org/rfc/rfc1034.html",
+    "abstract": "DNS 如何从一个名字找到对应的记录？这份基础文档介绍域名树、区域、授权服务器与递归查询。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC1035",
+    "title": "Domain names - implementation and specification",
+    "authors": [
+      "P. Mockapetris"
+    ],
+    "year": 1987,
+    "venue": "RFC 1035",
+    "doi": "10.17487/rfc1035",
+    "url": "https://www.rfc-editor.org/rfc/rfc1035.html",
+    "abstract": "DNS 请求和响应的报文由哪些部分组成？文档描述资源记录、报文压缩及解析器的实现细节。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC7766",
+    "title": "DNS Transport over TCP - Implementation Requirements",
+    "authors": [
+      "J. Dickinson",
+      "S. Dickinson",
+      "R. Bellis",
+      "A. Mankin",
+      "D. Wessels"
+    ],
+    "year": 2016,
+    "venue": "RFC 7766",
+    "doi": "10.17487/rfc7766",
+    "url": "https://www.rfc-editor.org/rfc/rfc7766.html",
+    "abstract": "讨论 DNS 通过 TCP 传输时如何复用连接、并行提交多条查询，以及处理较大的响应。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC7858",
+    "title": "Specification for DNS over Transport Layer Security (TLS)",
+    "authors": [
+      "Z. Hu",
+      "L. Zhu",
+      "J. Heidemann",
+      "A. Mankin",
+      "D. Wessels",
+      "P. Hoffman"
+    ],
+    "year": 2016,
+    "venue": "RFC 7858",
+    "doi": "10.17487/rfc7858",
+    "url": "https://www.rfc-editor.org/rfc/rfc7858.html",
+    "abstract": "DNS over TLS 在解析客户端与解析服务器之间建立加密通道，文档说明连接建立、复用和查询处理。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC8484",
+    "title": "DNS Queries over HTTPS (DoH)",
+    "authors": [
+      "P. Hoffman",
+      "P. McManus"
+    ],
+    "year": 2018,
+    "venue": "RFC 8484",
+    "doi": "10.17487/rfc8484",
+    "url": "https://www.rfc-editor.org/rfc/rfc8484.html",
+    "abstract": "DNS over HTTPS 将域名查询封装为 HTTP 交换，介绍请求编码、响应内容与缓存之间的关系。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC9499",
+    "title": "DNS Terminology",
+    "authors": [
+      "P. Hoffman",
+      "K. Fujiwara"
+    ],
+    "year": 2024,
+    "venue": "RFC 9499",
+    "doi": "10.17487/rfc9499",
+    "url": "https://www.rfc-editor.org/rfc/rfc9499.html",
+    "abstract": "集中解释 DNS 体系中常见的域、区域、委派和解析器等术语，适合用来对照不同规范的用词。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC4271",
+    "title": "A Border Gateway Protocol 4 (BGP-4)",
+    "authors": [
+      "Y. Rekhter",
+      "T. Li",
+      "S. Hares"
+    ],
+    "year": 2006,
+    "venue": "RFC 4271",
+    "doi": "10.17487/rfc4271",
+    "url": "https://www.rfc-editor.org/rfc/rfc4271.html",
+    "abstract": "BGP 路由器如何在自治系统之间通告可达前缀？文档说明路径属性、邻居状态和路由选择过程。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC2328",
+    "title": "OSPF Version 2",
+    "authors": [
+      "J. Moy"
+    ],
+    "year": 1998,
+    "venue": "RFC 2328",
+    "doi": "10.17487/rfc2328",
+    "url": "https://www.rfc-editor.org/rfc/rfc2328.html",
+    "abstract": "OSPF 路由器在自治系统内部交换链路状态信息，并以此计算最短路径。文档还讨论区域划分。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC2453",
+    "title": "RIP Version 2",
+    "authors": [
+      "G. Malkin"
+    ],
+    "year": 1998,
+    "venue": "RFC 2453",
+    "doi": "10.17487/rfc2453",
+    "url": "https://www.rfc-editor.org/rfc/rfc2453.html",
+    "abstract": "RIP 第二版通过距离向量交换路由信息，说明跳数度量、路由超时和子网掩码的作用。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC5340",
+    "title": "OSPF for IPv6",
+    "authors": [
+      "R. Coltun",
+      "D. Ferguson",
+      "J. Moy",
+      "A. Lindem"
+    ],
+    "year": 2008,
+    "venue": "RFC 5340",
+    "doi": "10.17487/rfc5340",
+    "url": "https://www.rfc-editor.org/rfc/rfc5340.html",
+    "abstract": "面向 IPv6 的 OSPF 如何组织邻接关系和路由信息？可对照 IPv4 版本理解地址与拓扑信息的分离。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC8200",
+    "title": "Internet Protocol, Version 6 (IPv6) Specification",
+    "authors": [
+      "S. Deering",
+      "R. Hinden"
+    ],
+    "year": 2017,
+    "venue": "RFC 8200",
+    "doi": "10.17487/rfc8200",
+    "url": "https://www.rfc-editor.org/rfc/rfc8200.html",
+    "abstract": "IPv6 分组采用固定长度的基本首部。文档介绍扩展首部、分片与路径上的节点处理规则。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC4861",
+    "title": "Neighbor Discovery for IP version 6 (IPv6)",
+    "authors": [
+      "T. Narten",
+      "E. Nordmark",
+      "W. Simpson",
+      "H. Soliman"
+    ],
+    "year": 2007,
+    "venue": "RFC 4861",
+    "doi": "10.17487/rfc4861",
+    "url": "https://www.rfc-editor.org/rfc/rfc4861.html",
+    "abstract": "IPv6 节点如何发现同链路邻居和默认路由器？文档说明地址解析、邻居可达性检测与重定向。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC4443",
+    "title": "Internet Control Message Protocol (ICMPv6) for the Internet Protocol Version 6 (IPv6) Specification",
+    "authors": [
+      "A. Conta",
+      "S. Deering",
+      "M. Gupta"
+    ],
+    "year": 2006,
+    "venue": "RFC 4443",
+    "doi": "10.17487/rfc4443",
+    "url": "https://www.rfc-editor.org/rfc/rfc4443.html",
+    "abstract": "ICMPv6 用于传送 IPv6 网络中的差错和信息消息，例如分组过大、目的不可达和回显请求。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC2131",
+    "title": "Dynamic Host Configuration Protocol",
+    "authors": [
+      "R. Droms"
+    ],
+    "year": 1997,
+    "venue": "RFC 2131",
+    "doi": "10.17487/rfc2131",
+    "url": "https://www.rfc-editor.org/rfc/rfc2131.html",
+    "abstract": "DHCP 通过客户端与服务器的消息交换分配地址。结合租约过程，可以理解设备接入网络后如何获取配置。"
+  },
+  {
+    "source": "RFC Editor",
+    "sourceId": "RFC8446",
+    "title": "The Transport Layer Security (TLS) Protocol Version 1.3",
+    "authors": [
+      "E. Rescorla"
+    ],
+    "year": 2018,
+    "venue": "RFC 8446",
+    "doi": "10.17487/rfc8446",
+    "url": "https://www.rfc-editor.org/rfc/rfc8446.html",
+    "abstract": "TLS 1.3 如何建立加密连接？文档介绍握手消息、认证、密钥协商和应用数据记录的分工。"
+  }
+]

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PaperLens · 网络文献检索</title>
+  <link rel="icon" href="/logo.svg">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="/"><img src="/logo.svg" width="36" height="36" alt="">PaperLens</a>
+    <nav aria-label="主导航">
+      <a id="home" href="/">文献检索</a>
+      <a id="saves" href="/?saved=1">我的收藏</a>
+    </nav>
+    <button id="help" aria-label="使用指南"><i data-icon="help"></i><span>使用指南</span></button>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero" aria-label="搜索文献">
+    <div class="kicker"><span></span> COMPUTER NETWORKS</div>
+    <h1>计算机网络文献检索</h1>
+    <form id="search" role="search" novalidate>
+      <label class="dropdown"><select id="field" aria-label="检索范围">
+        <option value="all">全部字段</option><option value="title">题名</option>
+        <option value="authors">作者</option><option value="abstract">摘要</option>
+      </select><i data-icon="down"></i></label>
+      <input type="search" id="q" aria-label="检索词" autocomplete="off" placeholder="题名、作者或关键词">
+      <button class="primary" aria-label="检索"><i data-icon="search"></i><span>检索</span></button>
+    </form>
+    <div id="hint" role="alert" hidden></div>
+    <div id="topics"><span>推荐主题</span><button>TCP</button><button>拥塞控制</button><button>QUIC</button><button>DNS</button><button>HTTP</button></div>
+  </section>
+  <section id="results" aria-labelledby="heading">
+    <div class="toolbar">
+      <div class="summary"><h2 id="heading">全部文献</h2><span id="total" aria-live="polite"></span></div>
+      <div id="filters">
+        <button id="years" class="control" aria-expanded="false" aria-controls="range"><i data-icon="calendar"></i><span>全部年份</span><i data-icon="down"></i></button>
+        <form id="range" hidden>
+          <strong>发表年份</strong>
+          <div class="pair"><input aria-label="起始年份" inputmode="numeric" id="start" placeholder="起始年份">至<input id="end" aria-label="结束年份" inputmode="numeric" placeholder="结束年份"></div>
+          <div id="yearError" role="alert"></div>
+          <div class="pair"><button id="reset" type="button">清除限制</button><button class="primary">应用</button></div>
+        </form>
+        <label class="control dropdown" id="sortBox"><i data-icon="sort"></i><select id="sort" aria-label="排序方式"><option value="year">最新发表</option><option value="oldest">最早发表</option><option value="relevance">相关度优先</option></select><i data-icon="down"></i></label>
+      </div>
+    </div>
+    <div id="list" aria-live="polite"></div>
+    <div id="pages" aria-label="分页"></div>
+  </section>
+  <footer><span id="stats"></span><span id="notice">HTTP 连接未加密，请仅输入公开检索词。</span></footer>
+</main>
+<dialog aria-labelledby="dialogTitle">
+  <button class="icon close" aria-label="关闭"><i data-icon="close"></i></button>
+  <div id="body"></div>
+</dialog>
+<div id="toast" role="status" hidden></div>
+</body>
+</html>

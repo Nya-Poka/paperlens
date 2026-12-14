@@ -1,0 +1,25 @@
+[Unit]
+Description=PaperLens search API
+After=network.target
+
+[Service]
+Type=simple
+User=paperlens
+Group=paperlens
+WorkingDirectory=/opt/paperlens
+StateDirectory=paperlens
+StateDirectoryMode=0750
+Environment=PAPER_DB=/var/lib/paperlens/papers.db
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/paperlens/.venv/bin/python -m uvicorn app:app --host 127.0.0.1 --port 8080 --no-access-log
+Restart=on-failure
+RestartSec=3
+UMask=0027
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

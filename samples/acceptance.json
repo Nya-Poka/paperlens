@@ -1,0 +1,6 @@
+[
+  {"source":"demo","sourceId":"A","title":"TCP 拥塞控制","authors":["陈静"],"year":2022,"abstract":"传输层性能"},
+  {"source":"demo","sourceId":"B","title":"TCP 性能研究","authors":["王宁"],"year":2025,"abstract":"拥塞窗口变化"},
+  {"source":"demo","sourceId":"C","title":"拥塞与队列管理","authors":["陈静"],"year":2024,"abstract":"路由器排队"},
+  {"source":"demo","sourceId":"D","title":"TCP 拥塞实验","authors":["王宁"],"year":null,"abstract":null}
+]
